@@ -1,0 +1,4 @@
+write a library class with no_of books and books as two instance variable.
+Write a program to create a library from this library class and
+Show  how you can print all books and get number of books using different methods.
+Show that your program doesnot persist the books after the prorgram is stooped
